@@ -1,0 +1,57 @@
+ [
+    {
+      "recipe_id": 1,
+      "recipe_name": "Teriyaki Chicken Stir Fry",
+      "short_description": "A delicious and savory stir-fry dish with tender chicken and fresh vegetables, glazed in a flavorful teriyaki sauce.",
+      "ingredients": ["550 g chicken", "120 ml soy sauce", "200 g basil leaves", "400 g mushroom"],
+      "preparing_time": 30 ,
+      "calories": 320,
+      "recipe_image": "https://media.istockphoto.com/id/104704117/photo/restaurant-plates.jpg?s=1024x1024&w=is&k=20&c=E3R2zzqMOSjWHIxUg07jTbs3BiGVcurZGiV_xHdk3YI="
+    },
+    {
+      "recipe_id": 2,
+      "recipe_name": "Spaghetti Carbonara",
+      "short_description": "Classic Italian pasta dish featuring spaghetti tossed in a creamy sauce with crispy bacon, Parmesan cheese, and black pepper.",
+      "ingredients": ["350 g spaghetti", "200 g bacon", "4 eggs", "100 g grated Parmesan cheese"],
+      "preparing_time": 25 ,
+      "calories": 480 ,
+      "recipe_image": "https://media.istockphoto.com/id/459073147/photo/dish.jpg?s=612x612&w=0&k=20&c=99G5YMaKm9Gb8iLj30-RiC99tGqkOPZ6eYsNQrdjQQ8="
+    },
+    {
+      "recipe_id": 3,
+      "recipe_name": "Mango Salsa Chicken",
+      "short_description": "Tender grilled chicken breasts topped with a vibrant and refreshing mango salsa, bursting with tropical flavors.",
+      "ingredients": ["4 chicken breasts", "2 ripe mangoes", "1 red bell pepper", "1/2 red onion"],
+      "preparing_time": 35 ,
+      "calories": 280 ,
+      "recipe_image": "https://media.istockphoto.com/id/187441187/photo/chicken-and-asparagus.jpg?s=1024x1024&w=is&k=20&c=xdA8MZAlz5oXM09KzrSsZ_BWFPUGfZqkH5loFZC11HQ="
+    },
+    {
+      "recipe_id": 4,
+      "recipe_name": "Chocolate Cake",
+      "short_description": "A colorful medley of fresh vegetables stir-fried to perfection and seasoned with a savory sauce.",
+      "ingredients": ["200 g broccoli", "150 g carrots", "100 g bell peppers", "150 g snow peas"],
+      "preparing_time": 20 ,
+      "calories": 180 ,
+      "recipe_image": "https://media.istockphoto.com/id/1035109138/photo/chocolate-cake-with-bonbon.jpg?s=1024x1024&w=is&k=20&c=T6a_XxKUzh9LEA4Wd-e48NC4wmSwWlFBHmSfNWQDFwA="
+    },
+    {
+      "recipe_id": 5,
+      "recipe_name": "Quinoa Salad with Roasted Vegetables",
+      "short_description": "Nutrient-packed quinoa salad featuring a mix of roasted vegetables, fresh herbs, and a zesty dressing.",
+      "ingredients": ["1 cup quinoa", "200 g cherry tomatoes", "1 zucchini", "1 red onion"],
+      "preparing_time": 40 ,
+      "calories": 250,
+      "recipe_image": "https://media.istockphoto.com/id/479831676/photo/caprese-caprese-salad-italian-salad-mediterranean-salad-italian-cuisine.jpg?s=1024x1024&w=is&k=20&c=oiEtwoS3GnxjOj-5KXEicp8jhgkYxZ7z5iJuAcon-pU="
+    },
+    {
+      "recipe_id": 6,
+      "recipe_name": "Mixed Fruits Juice",
+      "short_description": "Indulgent and comforting risotto made with creamy Arborio rice and flavorful mushrooms.",
+      "ingredients": ["300 g Arborio rice", "400 g mushrooms", "1 onion", "2 cloves garlic"],
+      "preparing_time": 45 ,
+      "calories": 380,
+      "recipe_image": "https://media.istockphoto.com/id/155376375/photo/fruit-juice.jpg?s=1024x1024&w=is&k=20&c=jKvkz652eU5aUQsAmiD-816IpuPwcVXkSdZ29WJ1aLE="
+    }
+  ]
+
